@@ -1,4 +1,4 @@
-# 소비(SOBI) — 제가 맡은 부분 (이윤우)
+# 소비(SOBI): 제가 맡은 부분 (이윤우)
 
 6명이 만든 소비(SOBI)에서 제가 맡은 프론트엔드 부분만 정리한 문서입니다. 서비스 전체 소개는 [README](README.md)에 있습니다.
 
@@ -21,7 +21,7 @@
 | 로그인 | 사업자 인증 |
 | :---: | :---: |
 | <a href="docs/screenshots/02_login.png"><img src="docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-02_login.png" width="420"/></a> | <a href="docs/screenshots/31_pre_verify.png"><img src="docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-31_pre_verify.png" width="420"/></a> |
-| **대시보드 — 자격 판정 요약 · 지원 가능 상품** | **대시보드 — 상환 일정 · 보험 · 매출** |
+| **대시보드: 자격 판정 요약 · 지원 가능 상품** | **대시보드: 상환 일정 · 보험 · 매출** |
 | <a href="docs/screenshots/10_dashboard.png"><img src="docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-10_dashboard.png" width="420"/></a> | <a href="docs/screenshots/10_dashboard.png"><img src="docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-10_dashboard_2.png" width="420"/></a> |
 | **마이페이지** | **예비창업자 대시보드** |
 | <a href="docs/screenshots/23_mypage.png"><img src="docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-23_mypage.png" width="420"/></a> | <a href="docs/screenshots/30_pre_dashboard.png"><img src="docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-30_pre_dashboard.png" width="420"/></a> |
@@ -30,9 +30,9 @@
 
 ```
 frontend/src
-├── app/          앱 조립 — 라우터·보호 라우트·레이아웃
+├── app/          앱 조립: 라우터·보호 라우트·레이아웃
 ├── pages/        라우트 단위 페이지 (features 를 조합만 한다)
-├── features/     도메인별 폴더 — 각 폴더 안에 api/ hooks/ components/ model/
+├── features/     도메인별 폴더: 각 폴더 안에 api/ hooks/ components/ model/
 ├── shared/       api(axios·queryClient) · lib/store(zustand) · ui · types · utils
 └── mocks/        MSW 핸들러 (백엔드 병렬 개발)
 ```
