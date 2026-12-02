@@ -12,7 +12,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.141-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16%20%2B%20pgvector-4169E1?logo=postgresql&logoColor=white)
 
-🔗 **서비스** : https://j15d101.p.ssafy.io
+🔗 **서비스** : https://j15d101.p.ssafy.io (발표 기간 운영)
 
 > 로컬 실행·배포 방법은 별도 **포팅 매뉴얼**에 있습니다.
 
@@ -211,7 +211,7 @@ USER · BUSINESS · MYDATA · PROGRAM 소스에서 값 resolve ─────�
 
 ## 👥 팀
 
-SSAFY 15기 특화 프로젝트 · D101
+삼성청년SW·AI아카데미 프로젝트 · D101
 
 | 이름 | 역할 | 담당 |
 |---|---|---|
@@ -235,7 +235,7 @@ SSAFY 15기 특화 프로젝트 · D101
 ### 1. Project Overview
 
 - 프로젝트명: 소비(SOBI) — 마이데이터 기반 소상공인 정책자금 자격 판정·매칭 서비스
-- 개발 기간: 2026.08.17 ~ 2026.10.02 (기획·설계 포함 약 7주, SSAFY 15기 특화 프로젝트)
+- 개발 기간: 2026.08.17 ~ 2026.10.02 (기획·설계 포함 약 7주)
 - 팀 구성: 6명 (프론트엔드 2 · 백엔드·AI 3 · 인프라 1)
 - 담당 역할: 프론트엔드 파트장(프론트 2명 중 리드). 팀장은 따로 있습니다
 - GitHub: https://github.com/luster-woo/Sobi
@@ -278,7 +278,7 @@ frontend/src
 
 ### 5. Technical Challenges
 
-| Situation | Cause | Solution | Result |
+| 상황 | 원인 | 해결 | 결과 |
 |---|---|---|---|
 | 화면에 들어가면 가끔 로그아웃 | 동시 401마다 재발급을 불러 폐기된 토큰을 보냄 | 첫 재발급의 Promise 공유 | 동시 요청에서 재발급이 한 번만 나감 |
 | 판정 조회 하나가 실패하면 대시보드 전체가 오류 | 여러 조회를 한 묶음으로 처리 | 실패한 조각만 대체 화면 | 연동 전 사용자도 대시보드 진입 |
@@ -289,7 +289,7 @@ frontend/src
 - 응답 시간과 성능의 전후 값은 재지 않았습니다. 자동화된 테스트 코드도 넣지 못했습니다
 - 판정이 갈리는 축을 나눈 테스트 계정 6명으로 화면 분기를 확인했습니다
 - 초반에 프론트 공통 기반이 한 번 덮여 개발 일정이 이틀 밀렸고, 절차를 바꾼 뒤로는 차질이 없었습니다
-- 팀이 SSAFY 특화 프로젝트 우수상(6팀 중 3등)을 받았습니다
+- 팀이 프로젝트 우수상(6팀 중 3등)을 받았습니다
 
 ### 7. Retrospective
 
