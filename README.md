@@ -238,7 +238,7 @@ USER · BUSINESS · MYDATA · PROGRAM 소스에서 값 resolve ─────�
 - 개발 기간: 2026.08.17 ~ 2026.10.02 (기획·설계 포함 약 7주)
 - 팀 구성: 6명 (프론트엔드 2 · 백엔드·AI 3 · 인프라 1)
 - 담당 역할: 프론트엔드 파트장(프론트 2명 중 리드). 팀장은 따로 있습니다
-- GitHub: https://github.com/luster-woo/Sobi
+- GitHub: https://github.com/luster-woo/SOBI
 - 기술 스택 (제가 쓴 것): React 19 · TypeScript · Vite 8 · Tailwind CSS v4 · TanStack Query v5 · Zustand · React Router 8 · Axios · MSW · ESLint
 
 ### 2. My Contribution
